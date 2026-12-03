@@ -7,7 +7,7 @@
 
 | 프로그램 | 설명 | 버전 | 운영체제 | 다운로드 |
 |---|---|---|---|---|
-| **행정 도우미** | 문서 편집·AI 문서 작성 · 설치형·자동 업데이트 | 3.33.1 | Windows x64 | **[설치 파일 다운로드](https://github.com/myccol/program-downloads/releases/download/adminhelper-v3.33.1/AdminHelper-Setup-3.33.1.exe)** · [설치·업데이트 안내](https://github.com/myccol/program-downloads/releases/tag/adminhelper-v3.33.1) · [SHA-256](https://github.com/myccol/program-downloads/releases/download/adminhelper-v3.33.1/SHA256SUMS.txt) |
+| **행정 도우미** | 문서 편집·AI 문서 작성 · 설치형·자동 업데이트 | 3.33.2 | Windows x64 | **[설치 파일 다운로드](https://github.com/myccol/program-downloads/releases/download/adminhelper-v3.33.2/AdminHelper-Setup-3.33.2.exe)** · [설치·업데이트 안내](https://github.com/myccol/program-downloads/releases/tag/adminhelper-v3.33.2) · [SHA-256](https://github.com/myccol/program-downloads/releases/download/adminhelper-v3.33.2/SHA256SUMS.txt) |
 | **소리상자** | AI 음성 생성 프로그램 · MSI 설치형 | 0.5.10 (myccol) | Windows x64 | **[설치본 ZIP 다운로드](https://github.com/myccol/program-downloads/releases/download/sorisangja-v0.5.10-myccol/Sorisangja-0.5.10-Windows-x64-Installer-v2.zip)** · [설치 안내](https://github.com/myccol/program-downloads/releases/tag/sorisangja-v0.5.10-myccol) · [SHA-256](https://github.com/myccol/program-downloads/releases/download/sorisangja-v0.5.10-myccol/Sorisangja-0.5.10-Installer-v2-SHA256SUMS.txt) |
 | **Content FindAll** | 문서 검색 프로그램 · 설치형·자동 업데이트 | 3.1.4 | Windows x64 | **[설치 파일 다운로드](https://github.com/myccol/program-downloads/releases/download/content-findall-v3.1.4/Content_FindAll_Ver_3.1.4_Setup.exe)** · [설치·업데이트 안내](https://github.com/myccol/program-downloads/releases/tag/content-findall-update) · [SHA-256](https://github.com/myccol/program-downloads/releases/download/content-findall-v3.1.4/SHA256SUMS.txt) |
 
