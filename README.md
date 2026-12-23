@@ -10,7 +10,7 @@
 | **행정 도우미** | 문서 편집·AI 문서 작성 · 설치형·자동 업데이트 | 4.11.0 | Windows x64 | **[설치 파일 다운로드](https://github.com/myccol/program-downloads/releases/download/adminhelper-v4.11.0/AdminHelper-Setup-4.11.0.exe)** · [설치·업데이트 안내](https://github.com/myccol/program-downloads/releases/tag/adminhelper-v4.11.0) · [SHA-256](https://github.com/myccol/program-downloads/releases/download/adminhelper-v4.11.0/SHA256SUMS.txt) |
 | **소리상자** | AI 음성 생성 프로그램 · MSI 설치형 | 0.5.10 (myccol) | Windows x64 | **[설치본 ZIP 다운로드](https://github.com/myccol/program-downloads/releases/download/sorisangja-v0.5.10-myccol/Sorisangja-0.5.10-Windows-x64-Installer-v2.zip)** · [설치 안내](https://github.com/myccol/program-downloads/releases/tag/sorisangja-v0.5.10-myccol) · [SHA-256](https://github.com/myccol/program-downloads/releases/download/sorisangja-v0.5.10-myccol/Sorisangja-0.5.10-Installer-v2-SHA256SUMS.txt) |
 | **Content FindAll** | 문서 검색 프로그램 · 설치형·자동 업데이트 | 3.1.4 | Windows x64 | **[설치 파일 다운로드](https://github.com/myccol/program-downloads/releases/download/content-findall-v3.1.4/Content_FindAll_Ver_3.1.4_Setup.exe)** · [설치·업데이트 안내](https://github.com/myccol/program-downloads/releases/tag/content-findall-update) · [SHA-256](https://github.com/myccol/program-downloads/releases/download/content-findall-v3.1.4/SHA256SUMS.txt) |
-| **키워드 검색 도우미** | 뉴스·보도자료 예약 검색 · 설치형·자동 업데이트 | 1.5.0 | Windows x64 | **[설치 파일 다운로드](https://github.com/myccol/program-downloads/releases/download/keyword-helper-v1.5.0/KeywordHelper-Setup-1.5.0.exe)** · [설치·업데이트 안내](https://github.com/myccol/program-downloads/releases/tag/keyword-helper-v1.5.0) · [SHA-256](https://github.com/myccol/program-downloads/releases/download/keyword-helper-v1.5.0/SHA256SUMS.txt) |
+| **뉴스 검색 도우미** | 뉴스·보도자료 복합 예약 검색 · 설치형·자동 업데이트 | 1.6.0 | Windows x64 | **[설치 파일 다운로드](https://github.com/myccol/program-downloads/releases/download/keyword-helper-v1.6.0/KeywordHelper-Setup-1.6.0.exe)** · [설치·업데이트 안내](https://github.com/myccol/program-downloads/releases/tag/keyword-helper-v1.6.0) · [SHA-256](https://github.com/myccol/program-downloads/releases/download/keyword-helper-v1.6.0/SHA256SUMS.txt) |
 
 ## 행정 도우미 설치와 업데이트
 
@@ -47,9 +47,9 @@ Python·FFmpeg·기본 CPU 실행 구성은 포함되어 있습니다. AI 모델
 
 [이전 3.0.5 무설치본과 실행 안내](https://github.com/myccol/program-downloads/releases/tag/content-findall-v3.0.5)
 
-## 키워드 검색 도우미 설치와 업데이트
+## 뉴스 검색 도우미 설치와 업데이트
 
-1. 기존 버전을 사용 중이면 **환경설정 → 완전 종료**를 누르고 설치 파일을 실행하세요. v1.4.0 이하에서는 이번에 한 번 직접 설치해야 합니다.
+1. 기존 **키워드 검색 도우미**의 새 이름입니다. v1.6.0에서는 필수어(AND), 하나 이상 포함(OR), 제외어(NOT)를 조합해 예약할 수 있습니다. v1.4.0 이하에서는 **환경설정 → 완전 종료** 후 설치 파일을 한 번 직접 실행하세요.
 2. 기존 프로그램을 제거할 필요가 없습니다. 같은 Windows 계정의 검색 예약, 기사, 즐겨찾기와 설정을 이어서 사용합니다.
 3. v1.5.0부터 새 버전을 자동 확인합니다. **업데이트 다운로드 → 다시 시작 및 설치**를 선택하면 업데이트 정보의 서명과 파일 해시를 검증하고 데이터를 백업한 뒤 설치합니다. 환경설정에서 직접 확인하거나 자동 확인을 끌 수 있습니다.
 
